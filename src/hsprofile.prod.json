@@ -1,0 +1,7 @@
+{
+  "accountId": 20511907,
+  "variables": {
+    "DOMAIN": "app.example.com",
+    "ENV": "prod"
+  }
+}

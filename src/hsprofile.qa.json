@@ -1,0 +1,7 @@
+{
+  "accountId": 50961581,
+  "variables": {
+    "DOMAIN": "qa.example.com",
+    "ENV": "qa"
+  }
+}
